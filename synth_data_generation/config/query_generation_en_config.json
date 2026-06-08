@@ -1,0 +1,78 @@
+{
+    "model_cfg": {
+        "model": "qg-lora",
+        "temperature": 1.0,
+        "n": 1
+    },
+    "write_to": "/data/group_data/cx_group/query_generation_data/paper_release_data/40M_cweb_sample/selections/gpt-dpo/random/1M/generated_queries/query_generator_llama.jsonl",
+    "graph_file_path": "/home/yus21/iclm_artifacts/graph/contriever_nn_top10.txt",
+    "clueweb22_base_path": "/home/yus21/clueweb22",
+    "break_list_to_single": null,
+    "input": [
+        {
+            "name": "doc_a",
+            "values": [
+                {
+                    "text": "{doc_a}",
+                    "ratio": 1.0
+                }
+            ]
+        },
+        {
+            "name": "doc_b",
+            "values": [
+                {
+                    "text": "{doc_b}",
+                    "ratio": 1.0
+                }
+            ]
+        },
+        {
+            "name": "language",
+            "values": [
+                {
+                    "text": "English",
+                    "ratio": 1.0
+                },
+                {
+                    "text": "Simplified Chinese",
+                    "ratio": 0.0
+                }
+            ]
+        },
+        {
+            "name": "query_length",
+            "values": [
+                {
+                    "text": "less than 7 words",
+                    "ratio": 0.2
+                },
+                {
+                    "text": "7-10 words",
+                    "ratio": 0.5
+                },
+                {
+                    "text": "10-15 words",
+                    "ratio": 0.3
+                }
+            ]
+        },
+        {
+            "name": "clarity",
+            "values": [
+                {
+                    "text": "clear",
+                    "ratio": 0.45
+                },
+                {
+                    "text": "understandable with some effort",
+                    "ratio": 0.45
+                },
+                {
+                    "text": "ambiguous",
+                    "ratio": 0.1
+                }
+            ]
+        }
+    ]
+}

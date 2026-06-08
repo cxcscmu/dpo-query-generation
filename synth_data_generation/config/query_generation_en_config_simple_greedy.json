@@ -1,0 +1,31 @@
+{
+    "model_cfg": {
+        "model": "qg-lora",
+        "temperature": 0,
+        "n": 1
+    },
+    "write_to": "/data/user_data/jmcoelho/datasets/llama_generator/dpo-ranker-greedy/query_generation_llama.jsonl",
+    "graph_file_path": "/home/yus21/iclm_artifacts/graph/contriever_nn_top10.txt",
+    "clueweb22_base_path": "/home/yus21/clueweb22",
+    "break_list_to_single": null,
+    "input": [
+        {
+            "name": "doc_a",
+            "values": [
+                {
+                    "text": "{doc_a}",
+                    "ratio": 1.0
+                }
+            ]
+        },
+        {
+            "name": "doc_b",
+            "values": [
+                {
+                    "text": "{doc_b}",
+                    "ratio": 1.0
+                }
+            ]
+        }
+    ]
+}
